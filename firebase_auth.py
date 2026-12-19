@@ -119,7 +119,7 @@ def sign_in_with_email_password(
         if create_account
         else "signInWithPassword"
     )
-
+    logging.error("Firebase auth operation: %s", operation)
     url = (
         "https://identitytoolkit.googleapis.com/v1/"
         f"accounts:{operation}?key={api_key}"

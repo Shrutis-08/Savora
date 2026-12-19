@@ -212,7 +212,12 @@ FOODS = [
         "price": 45,
         "rating": "4.8",
         "time": "15–20 min",
-        "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=900&q=85",
+        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Idli_Sambhar.jpg?width=900",
+        "photo_credit": {
+            "name": "Soumya Dey",
+            "license": "CC BY-SA 4.0",
+            "url": "https://commons.wikimedia.org/wiki/File:Idli_Sambar.JPG",
+        },
         "tag": "A gentle morning start",
         "description": "Soft mini idlis with a mild, freshly made sambar and coconut chutney.",
         "vegetarian": True,
@@ -227,11 +232,11 @@ FOODS = [
         "price": 89,
         "rating": "4.8",
         "time": "15–20 min",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Pav_bhaji_SWW.jpg/960px-Pav_bhaji_SWW.jpg",
+        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Masala_Pav.jpg?width=900",
         "photo_credit": {
-            "name": "Solowomanwalks",
-            "license": "CC BY-SA 3.0",
-            "url": "https://commons.wikimedia.org/wiki/File:Pav_bhaji_SWW.jpg",
+            "name": "Vsk2701",
+            "license": "CC BY-SA 4.0",
+            "url": "https://commons.wikimedia.org/wiki/File:Masala_Pav.jpg",
         },
         "tag": "Street-food gem",
         "description": "Buttery pav with a generous serving of slow-cooked, spiced vegetables.",
@@ -359,20 +364,22 @@ st.markdown(
     @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
 
     :root {
-        --cream: #F7F0E5;
-        --paper: #FFFCF6;
-        --ink: #302A25;
-        --muted: #655D53;
-        --terracotta: #B65338;
-        --terracotta-dark: #91432F;
-        --line: #E8DDD0;
-        --sage: #778365;
-        --sage-text: #586248;
+        --cream: #F7F8FF;
+        --paper: #FFFFFF;
+        --ink: #1D2340;
+        --muted: #68708A;
+        --terracotta: #6C63FF;
+        --terracotta-dark: #5146D8;
+        --accent: #22D3EE;
+        --orange: #8B5CF6;
+        --line: #E5E7F5;
+        --sage: #EDEBFF;
+        --sage-text: #5B55B8;
     }
 
     .stApp { background:var(--cream); color:var(--ink); }
     [data-testid="stHeader"], #MainMenu, footer, [data-testid="stSidebar"] { display:none !important; }
-    .block-container { max-width:1280px; padding:1.15rem 2rem 6rem; }
+    .block-container { max-width:1280px; padding:1.15rem 2rem 7rem; }
     p, span, label, div { font-family:'DM Sans',sans-serif; }
     h1, h2, h3 { font-family:'Manrope',sans-serif !important; color:var(--ink) !important; }
     a, a:visited, [data-testid="stMarkdownContainer"] a { color:var(--terracotta-dark) !important; text-decoration:none; }
@@ -382,12 +389,12 @@ st.markdown(
     .brand-logo { display:block; width:100%; height:auto; }
     .header-note { color:var(--muted); font-size:12px; }
     .header-note strong { display:block; margin-top:3px; color:var(--ink); font-size:14px; }
-    .hero { position:relative; display:flex; align-items:center; min-height:320px; padding:42px 6%; overflow:hidden; border-radius:30px; background:linear-gradient(90deg,rgba(35,29,25,.86),rgba(48,42,37,.58) 48%,rgba(48,42,37,.08)),url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1700&q=90') center 53%/cover; box-shadow:0 18px 42px #302a251a; }
+    .hero { position:relative; display:flex; align-items:center; min-height:320px; padding:42px 6%; overflow:hidden; border-radius:30px; background:linear-gradient(90deg,rgba(35,29,25,.86),rgba(48,42,37,.58) 48%,rgba(48,42,37,.08)),url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1700&q=90') center 53%/cover; box-shadow:0 18px 42px #35251F1a; }
     .hero-content { max-width:600px; }
-    .eyebrow { color:#F3C9B6; font-size:11px; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
+    .eyebrow { color:#F5D8C6; font-size:11px; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
     .hero h1 { margin:14px 0 12px; max-width:560px; color:#fff !important; font-size:clamp(36px,5vw,58px); line-height:1.03; letter-spacing:-2.3px; }
-    .hero p { margin:0; max-width:460px; color:#F7F0E5; font-size:15px; font-weight:600; line-height:1.65; }
-    .hero-copy { margin-top:5px !important; color:#F7F0E5 !important; font-size:13px !important; font-weight:400 !important; }
+    .hero p { margin:0; max-width:460px; color:#FFF8ED; font-size:15px; font-weight:600; line-height:1.65; }
+    .hero-copy { margin-top:5px !important; color:#FFF8ED !important; font-size:13px !important; font-weight:400 !important; }
     .section-heading { display:flex; justify-content:space-between; align-items:end; margin:34px 0 14px; }
     .section-kicker { color:var(--terracotta-dark); font-size:10px; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
     .section-heading h2 { margin:4px 0 0; font-size:23px; letter-spacing:-.6px; }
@@ -422,7 +429,7 @@ st.markdown(
     }
     .st-key-customer_details_form [data-testid="stCheckbox"]:has(input[type="checkbox"]:checked) {
         border-color:var(--terracotta);
-        background:#FFF7F0;
+        background:#F8F1E7;
     }
     [data-testid="stRadio"] label,
     [data-testid="stRadio"] label * { color:var(--ink) !important; }
@@ -436,7 +443,7 @@ st.markdown(
     }
     .st-key-checkout_fulfillment [data-testid="stRadio"] label:has(input[type="radio"]:checked) {
         border-color:var(--terracotta);
-        background:#FFF7F0;
+        background:#F8F1E7;
         color:var(--terracotta-dark) !important;
     }
     [data-testid="stWidgetLabel"],
@@ -447,22 +454,22 @@ st.markdown(
     [data-testid="stTextInput"] { margin:8px 0 12px; }
     [data-testid="stTextInput"] input,
     [data-testid="stTextArea"] textarea,
-    [data-testid="stNumberInput"] input { min-height:48px; border:1px solid #D5C8B8 !important; border-radius:13px !important; background:var(--paper) !important; color:var(--ink) !important; padding:0 14px !important; box-shadow:0 4px 16px #302a2508; }
+    [data-testid="stNumberInput"] input { min-height:48px; border:1px solid #E2D5C6 !important; border-radius:13px !important; background:var(--paper) !important; color:var(--ink) !important; padding:0 14px !important; box-shadow:0 4px 16px #35251F08; }
     [data-testid="stTextArea"] textarea { padding:12px 14px !important; }
-    [data-testid="stTextInput"] input:focus { border-color:#d6a18e !important; box-shadow:0 0 0 2px #B6533822; }
+    [data-testid="stTextInput"] input:focus { border-color:#C65D3B !important; box-shadow:0 0 0 2px #C65D3B22; }
     [data-testid="stTextInput"] input::placeholder,
-    [data-testid="stTextArea"] textarea::placeholder { color:#655D53 !important; opacity:1; }
-    [data-testid="stButton"] button { min-height:42px; border:1px solid #D5C8B8; border-radius:13px; background:var(--paper); color:var(--ink); font-weight:700; }
-    [data-testid="stButton"] button:hover { border-color:#B65338; background:#FFF9F1; color:#91432F; }
-    [data-testid="stButton"] button[kind="primary"] { border-color:#91432F; background:#91432F; color:#fff; }
-    [data-testid="stButton"] button[kind="primary"]:hover { border-color:#743323; background:#743323; color:#fff; }
+    [data-testid="stTextArea"] textarea::placeholder { color:#75675B !important; opacity:1; }
+    [data-testid="stButton"] button { min-height:42px; border:1px solid #E2D5C6; border-radius:13px; background:var(--paper); color:var(--ink); font-weight:700; }
+    [data-testid="stButton"] button:hover { border-color:#C65D3B; background:#F7F1E8; color:#285943; }
+    [data-testid="stButton"] button[kind="primary"] { border-color:#285943; background:#285943; color:#fff; }
+    [data-testid="stButton"] button[kind="primary"]:hover { border-color:#1D4534; background:#1D4534; color:#fff; }
     [data-testid="stButton"] button:disabled,
-    [data-testid="stButton"] button[disabled] { border-color:#D5C8B8 !important; background:#E8DDD0 !important; color:#655D53 !important; opacity:1 !important; cursor:not-allowed; }
-    [data-testid="stButton"] button:focus { box-shadow:0 0 0 2px #B6533844; }
+    [data-testid="stButton"] button[disabled] { border-color:#E2D5C6 !important; background:#E5EDE2 !important; color:#75675B !important; opacity:1 !important; cursor:not-allowed; }
+    [data-testid="stButton"] button:focus { box-shadow:0 0 0 2px #C65D3B44; }
     [data-testid="stButton"] button p { color:inherit; font-size:12px; }
     [data-testid="stFormSubmitButton"] button {
         min-height:42px;
-        border:1px solid #D5C8B8;
+        border:1px solid #E2D5C6;
         border-radius:13px;
         background:var(--paper);
         color:var(--ink);
@@ -471,20 +478,20 @@ st.markdown(
     [data-testid="stFormSubmitButton"] button p { color:inherit !important; }
     [data-testid="stFormSubmitButton"] button:hover:not(:disabled) {
         border-color:var(--terracotta);
-        background:#FFF9F1;
+        background:#F7F1E8;
         color:var(--terracotta-dark);
     }
     [data-testid="stFormSubmitButton"] button:focus-visible {
         outline:2px solid var(--terracotta);
         outline-offset:2px;
-        box-shadow:0 0 0 2px #B6533844;
+        box-shadow:0 0 0 2px #C65D3B44;
     }
     [data-testid="stFormSubmitButton"] button:disabled,
     [data-testid="stFormSubmitButton"] button[disabled],
     [data-testid="stFormSubmitButton"] button[aria-busy="true"] {
-        border-color:#D5C8B8 !important;
-        background:#E8DDD0 !important;
-        color:#655D53 !important;
+        border-color:#E2D5C6 !important;
+        background:#E5EDE2 !important;
+        color:#75675B !important;
         opacity:1 !important;
         cursor:not-allowed;
     }
@@ -498,20 +505,20 @@ st.markdown(
     }
     [data-testid="stFormSubmitButton"] button[data-testid="stBaseButton-primaryFormSubmit"] p { color:inherit !important; }
     [data-testid="stFormSubmitButton"] button[data-testid="stBaseButton-primaryFormSubmit"]:hover:not(:disabled) {
-        border-color:#91432F !important;
-        background:#91432F !important;
+        border-color:#285943 !important;
+        background:#285943 !important;
         color:#fff !important;
     }
     [data-testid="stFormSubmitButton"] button[data-testid="stBaseButton-primaryFormSubmit"]:focus-visible {
         outline:2px solid var(--terracotta);
         outline-offset:2px;
-        box-shadow:0 0 0 3px #B6533844;
+        box-shadow:0 0 0 3px #C65D3B44;
     }
     [data-testid="stFormSubmitButton"] button[data-testid="stBaseButton-primaryFormSubmit"]:disabled,
     [data-testid="stFormSubmitButton"] button[data-testid="stBaseButton-primaryFormSubmit"][aria-busy="true"] {
-        border-color:#D5C8B8 !important;
-        background:#E8DDD0 !important;
-        color:#655D53 !important;
+        border-color:#E2D5C6 !important;
+        background:#E5EDE2 !important;
+        color:#75675B !important;
         opacity:1;
         cursor:not-allowed;
     }
@@ -523,8 +530,8 @@ st.markdown(
     }
     [data-testid="stFileUploader"] button p { color:inherit !important; }
     [data-testid="stFileUploader"] button:hover:not(:disabled) {
-        border-color:#91432F !important;
-        background:#91432F !important;
+        border-color:#285943 !important;
+        background:#285943 !important;
         color:#fff !important;
     }
     [data-testid="stFileUploader"] button:focus-visible {
@@ -532,20 +539,20 @@ st.markdown(
         outline-offset:2px;
     }
     [data-testid="stFileUploader"] button:disabled {
-        border-color:#D5C8B8 !important;
-        background:#E8DDD0 !important;
-        color:#655D53 !important;
+        border-color:#E2D5C6 !important;
+        background:#E5EDE2 !important;
+        color:#75675B !important;
         opacity:1;
     }
     .quick-row [data-testid="stButton"] button { min-height:38px; border-radius:999px; }
     .quick-row [data-testid="stButton"] button[kind="primary"] { border-color:var(--terracotta); background:var(--terracotta); color:#fff; }
-    .category-card { overflow:hidden; border:1px solid var(--line); border-radius:20px; background:var(--paper); text-align:center; box-shadow:0 5px 16px #302a2508; transition:transform .18s ease, box-shadow .18s ease; }
-    .category-card:hover { transform:translateY(-3px); box-shadow:0 10px 24px #302a2514; }
+    .category-card { overflow:hidden; border:1px solid var(--line); border-radius:20px; background:var(--paper); text-align:center; box-shadow:0 5px 16px #35251F08; transition:transform .18s ease, box-shadow .18s ease; }
+    .category-card:hover { transform:translateY(-3px); box-shadow:0 10px 24px #35251F14; }
     .category-card img { display:block; width:100%; aspect-ratio:1.15; object-fit:cover; padding:7px; border-radius:15px; }
     .category-card .category-name { display:block; min-height:34px; padding:4px 4px 10px; color:var(--ink); font-size:12px; font-weight:700; }
 
-    .mood-card { min-height:126px; display:flex; flex-direction:column; justify-content:space-between; margin:2px 0 6px; padding:17px; border:1px solid var(--line); border-radius:19px; background:var(--paper); box-shadow:0 7px 20px #302a2508; transition:border-color .18s ease,background .18s ease,box-shadow .18s ease; }
-    .mood-card.is-active { border-color:var(--terracotta); background:#FFF7F0; box-shadow:0 9px 22px #B6533820; }
+    .mood-card { min-height:126px; display:flex; flex-direction:column; justify-content:space-between; margin:2px 0 6px; padding:17px; border:1px solid var(--line); border-radius:19px; background:var(--paper); box-shadow:0 7px 20px #35251F08; transition:border-color .18s ease,background .18s ease,box-shadow .18s ease; }
+    .mood-card.is-active { border-color:var(--terracotta); background:#F8F1E7; box-shadow:0 9px 22px #C65D3B20; }
     .mood-card strong { display:block; color:var(--ink); font:700 15px 'Manrope',sans-serif; line-height:1.35; }
     .mood-card.is-active strong { color:var(--terracotta-dark); }
     .mood-card .mood-copy { display:block; margin-top:7px; color:var(--muted); font-size:11px; line-height:1.5; }
@@ -553,7 +560,7 @@ st.markdown(
     .food-availability { display:flex; align-items:center; gap:7px; margin-top:10px; color:var(--sage-text); font-size:11px; font-weight:700; }
     .availability-dot { width:7px; height:7px; flex:none; border-radius:50%; background:var(--sage); }
     .budget-intro { margin:2px 0 15px; color:var(--muted); font-size:13px; }
-    .budget-choice { min-height:114px; display:flex; flex-direction:column; justify-content:space-between; margin:0 0 5px; padding:16px; border:1px solid var(--line); border-radius:19px; background:var(--paper); box-shadow:0 7px 20px #302a2508; }
+    .budget-choice { min-height:114px; display:flex; flex-direction:column; justify-content:space-between; margin:0 0 5px; padding:16px; border:1px solid var(--line); border-radius:19px; background:var(--paper); box-shadow:0 7px 20px #35251F08; }
     .budget-choice-icon { color:var(--terracotta); font-size:22px; line-height:1; }
     .budget-choice strong { display:block; margin-top:13px; color:var(--ink); font:800 17px 'Manrope',sans-serif; }
     .budget-choice span { display:block; margin-top:3px; color:var(--muted); font-size:11px; }
@@ -565,17 +572,17 @@ st.markdown(
     .promo-card { min-height:155px; display:flex; flex-direction:column; justify-content:space-between; margin:4px 0 0; padding:19px; border-radius:21px; color:#fff; }
     .promo-card h3 { margin:10px 0 4px; color:#fff !important; font-size:21px; line-height:1.15; }
     .promo-card p { margin:0; color:#fff; font-size:12px; }
-    .promo-one { background:linear-gradient(135deg,#91432F,#B65338); }
-    .promo-two { background:linear-gradient(135deg,#586248,#6D7656); }
+    .promo-one { background:linear-gradient(135deg,#285943,#C65D3B); }
+    .promo-two { background:linear-gradient(135deg,#47634F,#6D7656); }
     .promo-label { font-size:10px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
 
     .food-card { display:flex; height:100%; min-width:0; flex-direction:column; overflow:hidden; margin:0 0 5px; border:1px solid var(--line); border-radius:19px; background:var(--paper); transition:transform .18s ease,box-shadow .18s ease; }
     .food-card:hover { transform:translateY(-3px); box-shadow:0 12px 30px #49351c12; }
-    .food-image-wrap { position:relative; width:100%; flex:none; aspect-ratio:16/10; overflow:hidden; background:#E8DDD0; }
+    .food-image-wrap { position:relative; width:100%; flex:none; aspect-ratio:16/10; overflow:hidden; background:#E5EDE2; }
     .food-card img { display:block; width:100%; height:100%; object-fit:cover; }
     .food-tag { position:absolute; top:11px; left:11px; padding:6px 9px; border-radius:999px; background:#fffdf0ed; color:#55483b; font-size:10px; font-weight:800; }
     .food-credit { padding:5px 13px 0; color:var(--muted); font-size:9px; line-height:1.35; }
-    .food-card .food-credit { position:absolute; right:0; bottom:0; left:0; padding:17px 11px 6px; background:linear-gradient(transparent,#302A25C9); color:#fff; }
+    .food-card .food-credit { position:absolute; right:0; bottom:0; left:0; padding:17px 11px 6px; background:linear-gradient(transparent,#35251FC9); color:#fff; }
     .food-card .food-credit a,.food-card .food-credit a:visited { color:#fff !important; }
     .food-credit a,.food-credit a:visited { color:var(--muted) !important; text-decoration:underline; text-underline-offset:2px; }
     .food-body { display:flex; min-width:0; flex:1; flex-direction:column; padding:13px 15px 14px; }
@@ -595,7 +602,7 @@ st.markdown(
     .seller-stats { display:flex; justify-content:space-between; gap:8px; padding-top:10px; border-top:1px solid #f1eae0; color:#6d6358; font-size:11px; }
     .st-key-seller-profile-panel { height:100%; padding:20px; border:1px solid var(--line); border-radius:20px; background:var(--paper); }
     .seller-profile-location { margin:9px 0; color:var(--terracotta-dark); font-size:13px; font-weight:700; }
-    .seller-review { margin:7px 0; padding:11px 13px; border-left:3px solid #d6a18e; border-radius:0 10px 10px 0; background:#f6f0e7; color:#62584e; font-size:12px; }
+    .seller-review { margin:7px 0; padding:11px 13px; border-left:3px solid #C65D3B; border-radius:0 10px 10px 0; background:#f6f0e7; color:#62584e; font-size:12px; }
     .menu-description { min-height:40px; margin:7px 0 10px; color:var(--muted); font-size:12px; line-height:1.55; }
     .availability { margin-top:10px; color:var(--sage-text); font-size:11px; font-weight:700; }
     .cart-item { margin:6px 0 12px; padding:13px; border:1px solid var(--line); border-radius:17px; background:var(--paper); }
@@ -612,23 +619,23 @@ st.markdown(
     .order-status-preparing { background:#F5DDCF; color:#8A492F; }
     .order-status-completed { background:#DFEADF; color:#3F6444; }
     .order-status-rejected, .order-status-cancelled { background:#F8E2DF; color:#9B342A; }
-    .order-status-in-progress { background:#E8DDD0; color:var(--ink); }
-    .order-status-other { background:#E8DDD0; color:var(--ink); }
+    .order-status-in-progress { background:#E5EDE2; color:var(--ink); }
+    .order-status-other { background:#E5EDE2; color:var(--ink); }
     .order-status-message { margin:9px 0; color:var(--terracotta-dark); font-size:13px; font-weight:700; }
     .seller-order-status { margin-top:10px; color:var(--muted); font-size:12px; font-weight:700; }
     .order-tracker { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; margin:20px 2px 22px; }
     .order-tracker-step { position:relative; display:flex; min-width:0; align-items:center; flex-direction:column; gap:7px; text-align:center; }
     .order-tracker-dot { z-index:1; display:flex; width:27px; height:27px; align-items:center; justify-content:center; border:2px solid #D9CFC3; border-radius:50%; background:var(--paper); color:var(--muted); font-size:11px; font-weight:800; }
     .order-tracker-step.complete .order-tracker-dot { border-color:var(--terracotta); background:var(--terracotta); color:#fff; }
-    .order-tracker-step.active .order-tracker-dot { border-color:var(--terracotta); background:#FFF5EF; color:var(--terracotta-dark); box-shadow:0 0 0 4px #B653381A; }
+    .order-tracker-step.active .order-tracker-dot { border-color:var(--terracotta); background:#FFF5EF; color:var(--terracotta-dark); box-shadow:0 0 0 4px #C65D3B1A; }
     .order-tracker-label { max-width:100%; color:var(--muted); font-size:11px; font-weight:700; line-height:1.35; }
     .order-tracker-step.active .order-tracker-label, .order-tracker-step.complete .order-tracker-label { color:var(--terracotta-dark); }
-    .order-tracker-connector { position:absolute; top:13px; left:calc(50% + 14px); width:calc(100% - 28px); height:2px; background:#E8DDD0; }
+    .order-tracker-connector { position:absolute; top:13px; left:calc(50% + 14px); width:calc(100% - 28px); height:2px; background:#E5EDE2; }
     .order-tracker-connector.filled { background:var(--terracotta); }
     .order-tracker-step:last-child .order-tracker-connector { display:none; }
     .order-item { padding:8px 0; border-bottom:1px solid var(--line); }
     .order-item:last-child { border-bottom:0; }
-    .checkout-panel { padding:20px; border:1px solid var(--line); border-radius:20px; background:var(--paper); box-shadow:0 8px 24px #302a2508; }
+    .checkout-panel { padding:20px; border:1px solid var(--line); border-radius:20px; background:var(--paper); box-shadow:0 8px 24px #35251F08; }
     .checkout-panel h3 { margin:0 0 8px; color:var(--ink); font:700 18px 'Manrope',sans-serif; }
     .checkout-summary-item { display:flex; justify-content:space-between; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); color:var(--ink); font-size:13px; }
     .checkout-summary-item:last-of-type { border-bottom:0; }
@@ -670,7 +677,7 @@ st.markdown(
     .feature-card h3 { margin:9px 0 5px; font-size:16px; }
     .feature-card p { min-height:36px; margin:0 0 12px; color:var(--muted); font-size:12px; line-height:1.5; }
     .gem-location { margin:0 0 7px; color:var(--terracotta-dark); font-size:12px; font-weight:700; }
-    .group-code-card { margin:10px 0 16px; padding:16px; border:1px dashed #d6a18e; border-radius:16px; background:#fff8f0; }
+    .group-code-card { margin:10px 0 16px; padding:16px; border:1px dashed #C65D3B; border-radius:16px; background:#fff8f0; }
     .group-code-card strong { color:var(--terracotta-dark); font:800 22px 'Manrope',sans-serif; letter-spacing:.12em; }
     .group-summary { padding:16px; border:1px solid var(--line); border-radius:16px; background:var(--paper); }
     .trust-row { display:flex; justify-content:center; flex-wrap:wrap; gap:20px; margin:26px 0 4px; padding:17px 10px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); color:#71675b; font-size:12px; }
@@ -682,16 +689,19 @@ st.markdown(
     .st-key-bottom-nav [data-testid="stColumn"] { box-sizing:border-box; width:0 !important; min-width:0 !important; max-width:none !important; flex:1 1 0% !important; }
     .st-key-bottom-nav [data-testid="stButton"] button { width:100%; min-width:0; min-height:42px; padding:4px 1px; border:0; border-radius:10px; background:transparent; color:var(--ink); font-size:11px; }
     .st-key-bottom-nav [data-testid="stButton"] button p { margin:0; color:inherit; font-size:inherit; line-height:1.15; text-align:center; white-space:normal; overflow-wrap:anywhere; }
-    .st-key-bottom-nav [data-testid="stButton"] button[kind="primary"] { background:#B65338; color:#fff; }
-    .st-key-bottom-nav [data-testid="stButton"] button[kind="primary"]:hover { background:#B65338; color:#fff; }
+    .st-key-bottom-nav [data-testid="stButton"] button[kind="primary"] { background:#C65D3B; color:#fff; }
+    .st-key-bottom-nav [data-testid="stButton"] button[kind="primary"]:hover { background:#C65D3B; color:#fff; }
 
+    .st-key-ask-savora-panel { margin:14px 0 28px; padding:18px; border:1px solid #DCD9FF; border-radius:20px; background:linear-gradient(135deg,#FFFFFF,#F0F2FF); box-shadow:0 10px 28px #5146D812; }
+    .st-key-ask-savora-panel [data-testid="stFormSubmitButton"] button { border:0 !important; background:linear-gradient(100deg,#6C63FF,#8B5CF6) !important; color:#fff !important; }
+    .st-key-ask-savora-panel [data-testid="stFormSubmitButton"] button p { color:#fff !important; }
     @media (min-width: 721px) and (max-width: 1024px) {
         .block-container { padding:1rem 1.5rem 5rem; }
         .food-image-wrap { aspect-ratio:4/3; }
         [class*="st-key-food-grid-"] { grid-template-columns:repeat(2,minmax(0,1fr)); }
     }
     @media (max-width: 720px) {
-        .block-container { padding:.65rem .85rem calc(7rem + env(safe-area-inset-bottom)); }
+        .block-container { padding:.65rem .85rem calc(9rem + env(safe-area-inset-bottom)); }
         .site-header { padding-bottom:12px; }
         .order-tracker { margin:16px 0 18px; }
         .order-tracker-label { font-size:9px; }
@@ -772,6 +782,283 @@ st.markdown(
         .st-key-cart-items [data-testid="stButton"] button { min-height:36px; padding:2px; }
         .st-key-cart-items [data-testid="stButton"] button p { font-size:10px; }
     }
+
+    /* Savora AI-inspired visual refresh — UI only; no AI service is implied. */
+    :root {
+        --cream:#F7F8FF;
+        --paper:#FFFFFF;
+        --ink:#1D2340;
+        --muted:#68708A;
+        --terracotta:#6C63FF;
+        --terracotta-dark:#5146D8;
+        --accent:#22D3EE;
+        --orange:#8B5CF6;
+        --line:#E5E7F5;
+        --sage:#EDEBFF;
+        --sage-text:#5B55B8;
+    }
+    .stApp {
+        background:
+            radial-gradient(ellipse at 8% 0%, rgba(108,99,255,.10), transparent 32%),
+            radial-gradient(ellipse at 96% 14%, rgba(34,211,238,.09), transparent 28%),
+            #F7F8FF !important;
+        color:var(--ink) !important;
+    }
+    h1,h2,h3,h4,[data-testid="stMarkdownContainer"] p,
+    [data-testid="stWidgetLabel"] { color:var(--ink); }
+    .site-header { padding-top:8px; }
+    .hero {
+        border:1px solid rgba(255,255,255,.24);
+        box-shadow:0 22px 55px rgba(48,55,110,.18);
+    }
+    .section-kicker { color:var(--terracotta-dark) !important; }
+    .section-heading h2 { letter-spacing:-.8px; }
+    .category-card,.mood-card,.budget-choice,.food-card,.seller-card,
+    .cart-item,.cart-summary,.checkout-panel,.seller-dashboard-stat,
+    .seller-order-card,.seller-menu-row,.profile-address-card,
+    .feature-card,.group-summary,.st-key-seller-profile-panel {
+        border-color:var(--line) !important;
+        box-shadow:0 8px 26px rgba(57,65,130,.055);
+        border-radius:20px !important;
+    }
+    .category-card:hover,.food-card:hover {
+        box-shadow:0 16px 34px rgba(83,75,190,.13);
+    }
+    .mood-card.is-active,.st-key-customer_details_form [data-testid="stCheckbox"]:has(input:checked),
+    .st-key-checkout_fulfillment [data-testid="stRadio"] label:has(input[type="radio"]:checked) {
+        border-color:var(--terracotta) !important;
+        background:#F0EFFF !important;
+    }
+    .budget-custom,.checkout-review-detail,.checkout-privacy {
+        border-color:#DCD9FF !important;
+        background:#F1F0FF !important;
+    }
+    [data-testid="stSelectbox"] [data-baseweb="select"] > div,
+    [data-testid="stTextInput"] input,[data-testid="stTextArea"] textarea,
+    [data-testid="stNumberInput"] input {
+        border-color:#E0E3F3 !important;
+        border-radius:14px !important;
+        background:#FFFFFF !important;
+        color:var(--ink) !important;
+    }
+    [data-testid="stTextInput"] input:focus,
+    [data-testid="stTextArea"] textarea:focus,
+    [data-testid="stNumberInput"] input:focus {
+        border-color:var(--terracotta) !important;
+        box-shadow:0 0 0 3px rgba(108,99,255,.13) !important;
+    }
+    [data-testid="stButton"] button,
+    [data-testid="stFormSubmitButton"] button {
+        border-color:#E1E3F3 !important;
+        border-radius:14px !important;
+        background:#FFFFFF !important;
+        color:var(--ink) !important;
+        transition:all .18s ease;
+    }
+    [data-testid="stButton"] button:hover,
+    [data-testid="stFormSubmitButton"] button:hover:not(:disabled) {
+        border-color:#B9B4FF !important;
+        background:#F3F2FF !important;
+        color:var(--terracotta-dark) !important;
+        transform:translateY(-1px);
+    }
+    [data-testid="stButton"] button[kind="primary"],
+    [data-testid="stFormSubmitButton"] button[data-testid="stBaseButton-primaryFormSubmit"] {
+        border-color:#6C63FF !important;
+        background:linear-gradient(135deg,#6C63FF,#8B5CF6) !important;
+        color:#FFFFFF !important;
+        box-shadow:0 7px 18px rgba(108,99,255,.22);
+    }
+    [data-testid="stButton"] button[kind="primary"]:hover,
+    [data-testid="stFormSubmitButton"] button[data-testid="stBaseButton-primaryFormSubmit"]:hover:not(:disabled) {
+        border-color:#5146D8 !important;
+        background:linear-gradient(135deg,#5B52EA,#7950E8) !important;
+        color:#FFFFFF !important;
+    }
+    .rating { background:#5B55B8 !important; }
+    .food-availability,.availability { color:#4F7C68 !important; }
+    .availability-dot { background:#49B98A !important; }
+    .promo-one { background:linear-gradient(135deg,#625BEE,#9B75F5) !important; }
+    .promo-two { background:linear-gradient(135deg,#218FA8,#35C4C7) !important; }
+    .group-code-card {
+        border-color:#B9B4FF !important;
+        background:#F2F0FF !important;
+    }
+    .group-code-card strong,.seller-profile-location,.gem-location {
+        color:var(--terracotta-dark) !important;
+    }
+    .trust-row { border-color:var(--line) !important; color:var(--muted) !important; }
+    .st-key-bottom-nav {
+        border-color:rgba(224,226,245,.95) !important;
+        background:rgba(255,255,255,.94) !important;
+        box-shadow:0 -8px 28px rgba(57,65,130,.10) !important;
+    }
+    .st-key-bottom-nav [data-testid="stButton"] button[kind="primary"] {
+        background:linear-gradient(135deg,#6C63FF,#8B5CF6) !important;
+        color:#FFFFFF !important;
+    }
+    .order-tracker-step.complete .order-tracker-dot {
+        border-color:#6C63FF !important;
+        background:#6C63FF !important;
+    }
+    .order-tracker-step.active .order-tracker-dot {
+        border-color:#6C63FF !important;
+        background:#F0EFFF !important;
+        color:#5146D8 !important;
+        box-shadow:0 0 0 4px rgba(108,99,255,.13) !important;
+    }
+    .order-tracker-connector.filled { background:#6C63FF !important; }
+    .order-status-accepted,.order-status-completed {
+        background:#E4F5EC !important;
+        color:#347454 !important;
+    }
+    .order-status-in-progress,.order-status-other {
+        background:#EDEBFF !important;
+        color:#5146D8 !important;
+    }
+    /* Mobile polish: keep the hero copy readable and search visually unified. */
+    .hero .hero-tagline {
+        display:block;
+        margin:0 0 8px;
+        color:#FFFFFF !important;
+        font-family:'Manrope',sans-serif;
+        font-size:clamp(16px,2vw,20px);
+        font-weight:800;
+        line-height:1.4;
+        text-shadow:0 2px 12px rgba(0,0,0,.55);
+    }
+    .hero .hero-copy {
+        color:#FFFFFF !important;
+        text-shadow:0 1px 8px rgba(0,0,0,.45);
+    }
+    .st-key-home-search [data-testid="stTextInput"] {
+        margin:18px 0 16px;
+        padding:4px 8px 4px 42px;
+        border:1px solid #E0E3F3;
+        border-radius:16px;
+        background-color:#FFFFFF;
+        background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='%236C63FF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-4-4'/%3E%3C/svg%3E");
+        background-repeat:no-repeat;
+        background-position:15px center;
+        box-shadow:0 7px 22px rgba(57,65,130,.07);
+    }
+    .st-key-home-search [data-testid="stTextInput"] input {
+        min-height:46px;
+        padding-left:4px !important;
+        border:0 !important;
+        box-shadow:none !important;
+        background:transparent !important;
+    }
+    .st-key-home-search [data-testid="stTextInput"] input:focus {
+        border:0 !important;
+        box-shadow:none !important;
+    }
+    .st-key-home-search [data-testid="stTextInput"] > div {
+        border:0 !important;
+        background:transparent !important;
+    }
+    /* Final search-field correction: Streamlit/BaseWeb can retain a dark input surface
+       even when the outer search wrapper is white. Set every nested layer explicitly. */
+    .st-key-home-search [data-testid="stTextInput"],
+    .st-key-home-search [data-testid="stTextInput"] > div,
+    .st-key-home-search [data-baseweb="input"],
+    .st-key-home-search [data-baseweb="base-input"],
+    .st-key-home-search [data-baseweb="input"] > div,
+    .st-key-home-search [data-baseweb="base-input"] > div {
+        background:#FFFFFF !important;
+        background-color:#FFFFFF !important;
+        border-color:#E0E3F3 !important;
+        box-shadow:none !important;
+    }
+    .st-key-home-search input,
+    .st-key-home-search [data-testid="stTextInput"] input {
+        background:#FFFFFF !important;
+        background-color:#FFFFFF !important;
+        color:#25243A !important;
+        -webkit-text-fill-color:#25243A !important;
+        caret-color:#6C63FF !important;
+        opacity:1 !important;
+        border:0 !important;
+        box-shadow:none !important;
+    }
+    .st-key-home-search input::placeholder {
+        color:#77758A !important;
+        -webkit-text-fill-color:#77758A !important;
+        opacity:1 !important;
+    }
+    .st-key-bottom-nav { z-index:1000; }
+    @media (min-width:721px) {
+        .block-container {
+            padding-bottom:8rem !important;
+        }
+    }
+    @media (max-width:720px) {
+        .block-container {
+            padding-bottom:calc(11rem + env(safe-area-inset-bottom)) !important;
+        }
+        .site-header {
+            align-items:center;
+            gap:10px;
+            padding-top:4px;
+            padding-bottom:14px;
+        }
+        .brand { flex-basis:124px; }
+        .header-note {
+            max-width:58%;
+            text-align:right;
+            line-height:1.35;
+        }
+        .header-note strong {
+            font-size:12px;
+            line-height:1.35;
+        }
+        .hero { margin-top:4px; }
+    }
+    @media (max-width:480px) {
+        .hero .hero-tagline { font-size:15px; }
+        .st-key-home-search [data-testid="stTextInput"] {
+            margin-top:14px;
+            padding-left:39px;
+            background-position:13px center;
+        }
+    }
+
+    /* Mobile budget controls: give the amount field its own row and keep actions side by side. */
+    @media (max-width:720px) {
+        .st-key-budget-custom-controls [data-testid="stHorizontalBlock"] {
+            display:flex !important;
+            flex-wrap:wrap !important;
+            align-items:stretch !important;
+            gap:8px !important;
+        }
+        .st-key-budget-custom-controls [data-testid="stColumn"] {
+            min-width:0 !important;
+        }
+        .st-key-budget-custom-controls [data-testid="stColumn"]:first-child {
+            width:100% !important;
+            flex:1 1 100% !important;
+        }
+        .st-key-budget-custom-controls [data-testid="stColumn"]:nth-child(2),
+        .st-key-budget-custom-controls [data-testid="stColumn"]:nth-child(3) {
+            width:calc(50% - 4px) !important;
+            flex:1 1 calc(50% - 4px) !important;
+        }
+        .st-key-budget-custom-controls [data-testid="stNumberInput"] {
+            width:100% !important;
+        }
+        .st-key-budget-custom-controls [data-testid="stButton"] button {
+            min-height:46px;
+            white-space:normal;
+        }
+        .stApp:has(.budget-custom) .block-container {
+            padding-bottom:calc(13rem + env(safe-area-inset-bottom)) !important;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        *,*::before,*::after { transition:none !important; animation:none !important; }
+    }
+
     </style>
     """,
     unsafe_allow_html=True,
@@ -1592,13 +1879,16 @@ def render_customer_auth_panel(key_suffix):
     if auth_error:
         st.error(auth_error)
     with st.expander("Sign in or create a customer account", expanded=False):
+        # Keep the account-mode selector outside the form so Streamlit reruns
+        # immediately when the user switches modes. This keeps the submit
+        # button label and password autocomplete in sync with the selection.
+        account_action = st.radio(
+            "Customer account",
+            ["Sign in", "Create account"],
+            horizontal=True,
+            key=f"customer_auth_action_{key_suffix}",
+        )
         with st.form(f"customer_auth_form_{key_suffix}", clear_on_submit=True):
-            account_action = st.radio(
-                "Customer account",
-                ["Sign in", "Create account"],
-                horizontal=True,
-                key=f"customer_auth_action_{key_suffix}",
-            )
             email = st.text_input(
                 "Email address",
                 key=f"customer_auth_email_{key_suffix}",
@@ -4414,7 +4704,7 @@ st.markdown(
       <div class="hero-content">
         <span class="eyebrow">✦ &nbsp;Local Flavours. Delivered Faster.</span>
         <h1>Your Cravings,<br>Our Delivery.</h1>
-        <p>Your Food, Your Mood, Your Savora.</p>
+        <div class="hero-tagline">Your Food, Your Mood, Your Savora.</div>
         <p class="hero-copy">Discover fresh Indian favourites from the home kitchens around you.</p>
       </div>
     </section>
@@ -4422,10 +4712,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-search_icon, search_input = st.columns([0.45, 9.55])
-with search_icon:
-    st.markdown('<div style="padding-top:17px;font-size:22px;color:#B65338">⌕</div>', unsafe_allow_html=True)
-with search_input:
+with st.container(key="home-search"):
     st.text_input(
         "Search dishes and home chefs",
         placeholder="Search dishes, local kitchens or cravings...",
@@ -4594,32 +4881,64 @@ elif active_view is None:
                         args=(quick_filter,),
                     )
 
-    recommendation_heading, recommendation_action = st.columns([5, 2], vertical_alignment="bottom")
-    with recommendation_heading:
-        section_title(
-            "Picked for your cravings",
-            "Find Something Delicious",
-            "Discover something tasty for every craving.",
-        )
-    with recommendation_action:
-        st.button(
-            "Explore more →",
-            key="home_recommendations_explore",
-            use_container_width=True,
-            on_click=open_listing,
-            args=("explore",),
-        )
-    recommended_foods, recommendations_are_sample = home_recommendations(
-        selected_category,
-        selected_quick_filter,
-        selected_budget,
-    )
-    if recommendations_are_sample:
-        st.markdown(
-            '<div class="test-data-note">Sample food recommendations</div>',
-            unsafe_allow_html=True,
-        )
-    render_food_grid(recommended_foods, "home_recommendations")
+    # Savora's lightweight, catalogue-based food recommendation assistant.
+    section_title("Your personal food finder", "Ask Savora ✦", "Tell us what you feel like eating and your budget. We'll find matching dishes from the current Savora menu.")
+    with st.container(key="ask-savora-panel"):
+        with st.form("ask_savora_form"):
+            assistant_mood = st.selectbox(
+                "What are you craving?",
+                ["Comfort food", "Fresh & vegetarian", "Something spicy", "A sweet treat", "A quick bite", "Surprise me"],
+                key="ask_savora_mood",
+            )
+            assistant_diet = st.selectbox(
+                "Food preference",
+                ["Anything", "Vegetarian only"],
+                key="ask_savora_diet",
+            )
+            assistant_budget = st.number_input(
+                "Your maximum budget (₹)", min_value=1, max_value=5000, value=150, step=25,
+                key="ask_savora_budget",
+            )
+            assistant_submit = st.form_submit_button("Find my meal →", type="primary", use_container_width=True)
+        if assistant_submit:
+            st.session_state["ask_savora_requested"] = True
+            st.session_state["ask_savora_saved_mood"] = assistant_mood
+            st.session_state["ask_savora_saved_diet"] = assistant_diet
+            st.session_state["ask_savora_saved_budget"] = assistant_budget
+
+    if st.session_state.get("ask_savora_requested"):
+        mood = st.session_state.get("ask_savora_saved_mood", "Surprise me")
+        diet = st.session_state.get("ask_savora_saved_diet", "Anything")
+        budget = st.session_state.get("ask_savora_saved_budget", 150)
+        mood_terms = {
+            "Comfort food": ("thali", "pulao", "curry", "idli", "comfort"),
+            "Fresh & vegetarian": ("paneer", "poha", "idli", "vegetarian", "veg"),
+            "Something spicy": ("spice", "masala", "curry", "bhaji", "tikka"),
+            "A sweet treat": ("sweet", "modak", "sweets", "jaggery", "kesar"),
+            "A quick bite": ("snack", "poha", "bhaji", "pav", "idli"),
+            "Surprise me": (),
+        }
+        candidates = [
+            food for food in get_food_catalog()
+            if food_is_available(food)
+            and food.get("price", 0) <= budget
+            and (diet != "Vegetarian only" or food.get("vegetarian", False))
+        ]
+        terms = mood_terms.get(mood, ())
+        if terms:
+            mood_matches = [
+                food for food in candidates
+                if any(term in (food.get("name", "") + " " + food.get("category", "") + " " + food.get("description", "")).casefold() for term in terms)
+            ]
+            if mood_matches:
+                candidates = mood_matches
+        candidates.sort(key=lambda food: (-food.get("rating_value", 0), food.get("price", 0)))
+        st.markdown(f"**Savora found {len(candidates)} matching {'dish' if len(candidates) == 1 else 'dishes'}** for {mood.lower()} under ₹{budget}.")
+        if candidates:
+            render_food_grid(candidates[:3], "ask_savora_results", show_availability=True)
+        else:
+            st.info("No matching dishes found in this menu. Try a higher budget or another food preference.")
+        st.caption("Smart menu matching from Savora's current catalogue — not a live AI service. Menu availability and sample listings may change.")
 
     section_title("Find your perfect price", "What's your food budget?")
     st.markdown(
@@ -4707,6 +5026,34 @@ elif active_view is None:
         )
     else:
         st.info("Choose a budget above to see matching dishes from local kitchens.")
+
+
+    recommendation_heading, recommendation_action = st.columns([5, 2], vertical_alignment="bottom")
+    with recommendation_heading:
+        section_title(
+            "Picked for your cravings",
+            "Find Something Delicious",
+            "Discover something tasty for every craving.",
+        )
+    with recommendation_action:
+        st.button(
+            "Explore more →",
+            key="home_recommendations_explore",
+            use_container_width=True,
+            on_click=open_listing,
+            args=("explore",),
+        )
+    recommended_foods, recommendations_are_sample = home_recommendations(
+        selected_category,
+        selected_quick_filter,
+        selected_budget,
+    )
+    if recommendations_are_sample:
+        st.markdown(
+            '<div class="test-data-note">Sample food recommendations</div>',
+            unsafe_allow_html=True,
+        )
+    render_food_grid(recommended_foods, "home_recommendations")
 
     section_heading("Loved in your neighbourhood", "Local favourites", "Browse all", "explore")
     st.caption("Fresh picks from independent home kitchens nearby.")
